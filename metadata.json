@@ -1,0 +1,6 @@
+{
+  "name": "SMA-Vision",
+  "description": "Central AI Vision, WAV Speech Synthesis, and Smart Cane Safety Platform for the Smart Mobility Aid (ESP32-S3 CAM) assistive system.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
